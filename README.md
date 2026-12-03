@@ -6,6 +6,8 @@
 
 Compares weekly workload and shows how moving assignments would change it. This Markdown prompt is for teachers.
 
+[WebM preview](docs/preview.webm)
+
 ## Use
 
 1. Open the [English prompt](en/student-workload-audit.md) and paste it into your AI chat.
@@ -18,7 +20,7 @@ An activity breakdown and weekly totals with ranges.
 
 ## Scope and status
 
-The prompt guides a teacher's review. Final classroom decisions and verification remain with the teacher. This draft awaits approval and model-level testing records.
+The prompt guides a teacher's review. Final classroom decisions and verification remain with the teacher. Model-level testing records are pending.
 
 ## Data
 
