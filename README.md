@@ -2,7 +2,7 @@
 
 # Student workload audit
 
-![Cover illustration for Student workload audit](docs/preview.svg)
+![Cover illustration for Student workload audit](docs/preview.gif)
 
 Compares weekly workload and shows how moving assignments would change it. This Markdown prompt is for teachers.
 

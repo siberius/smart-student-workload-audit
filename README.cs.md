@@ -2,7 +2,7 @@
 
 # Audit studijní zátěže
 
-![Ilustrace k promptu Audit studijní zátěže](docs/preview.svg)
+![Ilustrace k promptu Audit studijní zátěže](docs/preview.gif)
 
 Porovnává zátěž mezi týdny a ukazuje dopad přesunu úloh. Prompt v Markdownu je určený učitelům.
 
